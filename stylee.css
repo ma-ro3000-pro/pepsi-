@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Quicksand:wght@300..700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Quicksand", sans-serif;
+    color: white;
+    text-transform: capitalize;
+    font-weight: 600;
+    box-sizing: border-box;
+}
+
+body{
+    background:#0236a7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    border-bottom: black solid 3px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo img{
+    width: 50px;
+    height: 50px;
+}
+
+/* NAV */
+ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.4s;
+}
+
+ul li a:hover {
+    transform: scale(1.1);
+}
+
+/* SECTION */
+section{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* TEXT */
+h3 , h2 {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-weight: 900;
+    font-size: 60px;
+}
+
+.text p {
+    max-width: 450px;
+    letter-spacing: 1px;
+    padding: 10px 0;
+}
+
+/* BUTTON */
+button{
+    background-color: rgb(216, 212, 212);
+    border-radius: 40px;
+    color: black;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: 2px solid black;
+    transition: 0.4s;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* PHOTO SECTION */
+.photo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.icons{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 28px;
+}
+
+.icons a i:hover{
+    color: black;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+}
+.cans{
+    display: flex;
+    justify-content: center;
+}
+.cans img{
+    margin-bottom: 80px ;
+    text-align: center;
+    height:100px ;
+    width:140px ;
+
+}
+@media (max-width: 900px){
+    section{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h3, h2{
+        font-size: 45px;
+    }
+
+    header{
+        justify-content: center;
+    }
+}@media (max-width: 600px){
+    ul{
+        justify-content: center;
+        gap: 15px;
+    }
+
+    h3, h2{
+        font-size: 32px;
+    }
+
+    .text p{
+        width: 100%;
+    }
+
+    section{
+        padding: 20px;
+    }
+
+    .icons{
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    img{
+        max-height: 300px;
+    }
+}
